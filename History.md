@@ -6,16 +6,18 @@
 
 [CKP-04: install and configure prettier](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/4) - Done
 
-[CKP-05: install and configure eslint](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/5)
+[CKP-05: install and configure eslint](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/5) - Done
 
-[CKP-06: install and configure jest, cover elements](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/6)
+[CKP-06: install and configure jest, cover elements](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/6) - Done
 
-[CKP-07: add keyboard navigation plugin logic](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/7)
+[CKP-07: add keyboard navigation plugin logic](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/7) - Done
 
-[CKP-08: add standard set of pipelines](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/8)
+[CKP-08: add standard set of pipelines](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/8) - Done
 
 [CKP-09: add pipeline that will trigger update version in related packages](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/9)
 
 [CKP-10: update documentation](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/10)
 
-[CKP-11: install and configure typescript](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/11)
+[CKP-11: install and configure typescript](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/11) - Done
+
+[CKP-12: support rtl direction](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/14) - Done
