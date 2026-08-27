@@ -14,10 +14,12 @@
 
 [CKP-08: add standard set of pipelines](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/8) - Done
 
-[CKP-09: add pipeline that will trigger update version in related packages](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/9)
+[CKP-09: add pipeline that will trigger update version in related packages](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/9) - Done
 
-[CKP-10: update documentation](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/10)
+[CKP-10: update documentation](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/10) - Done
 
 [CKP-11: install and configure typescript](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/11) - Done
 
 [CKP-12: support rtl direction](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/14) - Done
+
+[CKP-13: exclude prettier and commit lint configs from bundle](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/17) - Done
