@@ -23,3 +23,5 @@
 [CKP-12: support rtl direction](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/14) - Done
 
 [CKP-13: exclude prettier and commit lint configs from bundle](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/17) - Done
+
+[CKP-14: check alternative approach instead of enum const](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/21) - Done
