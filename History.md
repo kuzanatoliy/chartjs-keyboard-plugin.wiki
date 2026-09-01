@@ -27,3 +27,5 @@
 [CKP-14: check alternative approach instead of enum const](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/21) - Done
 
 [CKP-15: try to bundle package with tsup](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/23) - Done
+
+[CKP-16: add key's description in README.md](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/25) - Done
