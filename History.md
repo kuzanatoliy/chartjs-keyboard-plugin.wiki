@@ -29,3 +29,5 @@
 [CKP-15: try to bundle package with tsup](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/23) - Done
 
 [CKP-16: add key's description in README.md](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/25) - Done
+
+[CKP-17: add sction about chartjs integration](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/27)
