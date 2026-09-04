@@ -30,4 +30,4 @@
 
 [CKP-16: add key's description in README.md](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/25) - Done
 
-[CKP-17: add sction about chartjs integration](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/27)
+[CKP-17: add sction about chartjs integration](https://github.com/kuzanatoliy/chartjs-keyboard-plugin/issues/27) - Done
